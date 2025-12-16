@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "sounds": {
+    "sound_001": "sounds/sound_001",
+    "sound_002": "sounds/sound_002"
+  }
+}
